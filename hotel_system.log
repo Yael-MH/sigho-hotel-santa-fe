@@ -1,0 +1,136 @@
+ï»¿2025-12-13 14:00:07,630 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 14:00:21,057 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 14:00:44,520 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 14:01:15,761 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 14:01:24,842 - __main__ - INFO - Usuario autenticado: admin
+2025-12-13 14:03:37,307 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 14:03:55,768 - __main__ - INFO - Usuario autenticado: admin
+2025-12-13 14:04:34,577 - database.db_connection - ERROR - Error en la consulta: Not enough parameters for the SQL statement
+2025-12-13 14:04:34,579 - modules.admin_module - ERROR - Not enough parameters for the SQL statement
+2025-12-13 14:05:00,975 - database.db_connection - ERROR - Error en la consulta: Not enough parameters for the SQL statement
+2025-12-13 14:05:00,976 - modules.admin_module - ERROR - Not enough parameters for the SQL statement
+2025-12-13 14:05:06,716 - database.db_connection - INFO - Conexión cerrada
+2025-12-13 14:12:29,623 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 14:53:55,409 - __main__ - INFO - Usuario autenticado: admin
+2025-12-13 14:54:06,010 - database.db_connection - INFO - Conexión cerrada
+2025-12-13 14:58:33,626 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 14:58:42,894 - __main__ - INFO - Usuario autenticado: Rosa
+2025-12-13 15:05:04,759 - database.db_connection - INFO - Conexión cerrada
+2025-12-13 15:08:19,490 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 15:18:40,157 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 15:18:50,817 - __main__ - INFO - Usuario autenticado: Rosa
+2025-12-13 15:19:13,630 - database.db_connection - INFO - Conexión cerrada
+2025-12-13 15:26:10,757 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 15:26:18,643 - __main__ - INFO - Usuario autenticado: Rosa
+2025-12-13 15:26:24,166 - database.db_connection - INFO - Conexión cerrada
+2025-12-13 15:27:08,262 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 15:27:18,853 - __main__ - INFO - Usuario autenticado: Rosa
+2025-12-13 15:31:20,216 - database.db_connection - INFO - Conexión cerrada
+2025-12-13 15:33:26,974 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 15:33:35,487 - __main__ - INFO - Usuario autenticado: Rosa
+2025-12-13 15:33:42,889 - database.db_connection - INFO - Conexión cerrada
+2025-12-13 15:34:14,108 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 15:35:47,757 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 15:35:59,165 - __main__ - INFO - Usuario autenticado: Rosa
+2025-12-13 15:38:55,554 - database.db_connection - INFO - Conexión cerrada
+2025-12-13 15:39:40,137 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 15:39:47,750 - __main__ - INFO - Usuario autenticado: Rosa
+2025-12-13 15:42:22,805 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 15:42:29,135 - __main__ - INFO - Usuario autenticado: Rosa
+2025-12-13 15:43:02,105 - modules.reception_module - ERROR - Error al procesar pago: Habitación no encontrada
+2025-12-13 15:43:30,554 - database.db_connection - ERROR - Error en la consulta: 1054 (42S22): Unknown column 'referencia' in 'field list'
+2025-12-13 15:43:30,555 - modules.reception_module - ERROR - Error al procesar pago: 1054 (42S22): Unknown column 'referencia' in 'field list'
+2025-12-13 15:43:42,808 - database.db_connection - ERROR - Error en la consulta: 1054 (42S22): Unknown column 'referencia' in 'field list'
+2025-12-13 15:43:42,809 - modules.reception_module - ERROR - Error al procesar pago: 1054 (42S22): Unknown column 'referencia' in 'field list'
+2025-12-13 15:43:50,122 - database.db_connection - ERROR - Error en la consulta: 1054 (42S22): Unknown column 'referencia' in 'field list'
+2025-12-13 15:43:50,122 - modules.reception_module - ERROR - Error al procesar pago: 1054 (42S22): Unknown column 'referencia' in 'field list'
+2025-12-13 15:44:23,519 - database.db_connection - ERROR - Error en la consulta: 1054 (42S22): Unknown column 'referencia' in 'field list'
+2025-12-13 15:44:23,520 - modules.reception_module - ERROR - Error al procesar pago: 1054 (42S22): Unknown column 'referencia' in 'field list'
+2025-12-13 15:44:38,082 - database.db_connection - INFO - Conexión cerrada
+2025-12-13 15:46:13,838 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 15:46:20,535 - __main__ - INFO - Usuario autenticado: Rosa
+2025-12-13 15:46:45,296 - database.db_connection - ERROR - Error en la consulta: 1146 (42S02): Table 'hotel_santa_fe.logs_habitaciones' doesn't exist
+2025-12-13 15:46:45,297 - modules.reception_module - WARNING - No se pudo registrar el log: 1146 (42S02): Table 'hotel_santa_fe.logs_habitaciones' doesn't exist
+2025-12-13 15:47:22,110 - database.db_connection - INFO - Conexión cerrada
+2025-12-13 15:50:10,720 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 15:50:16,856 - __main__ - INFO - Usuario autenticado: Rosa
+2025-12-13 15:56:03,027 - database.db_connection - INFO - Conexión cerrada
+2025-12-13 15:56:56,257 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 15:57:24,848 - __main__ - INFO - Usuario autenticado: Rosa
+2025-12-13 15:57:40,401 - database.db_connection - INFO - Conexión cerrada
+2025-12-13 16:15:51,963 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 16:16:06,461 - __main__ - INFO - Usuario autenticado: Rosa
+2025-12-13 16:17:55,768 - database.db_connection - INFO - Conexión cerrada
+2025-12-13 16:21:38,584 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 16:23:25,181 - __main__ - INFO - Usuario autenticado: Rosa
+2025-12-13 16:28:42,897 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 16:29:43,612 - __main__ - INFO - Usuario autenticado: Rosa
+2025-12-13 16:46:12,091 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 16:46:27,089 - __main__ - INFO - Usuario autenticado: Rosa
+2025-12-13 16:47:11,017 - modules.reception_module - ERROR - Error al registrar check-in: name 'subtotal' is not defined
+2025-12-13 16:47:17,716 - modules.reception_module - ERROR - Error al registrar check-in: name 'subtotal' is not defined
+2025-12-13 16:54:49,479 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 16:54:58,501 - __main__ - INFO - Usuario autenticado: Rosa
+2025-12-13 16:55:53,378 - database.db_connection - ERROR - Error en la consulta: 1054 (42S22): Unknown column 'referencia' in 'field list'
+2025-12-13 16:55:53,378 - modules.reception_module - ERROR - Error al procesar pago: 1054 (42S22): Unknown column 'referencia' in 'field list'
+2025-12-13 16:56:13,588 - database.db_connection - ERROR - Error en la consulta: 1054 (42S22): Unknown column 'referencia' in 'field list'
+2025-12-13 16:56:13,588 - modules.reception_module - ERROR - Error al procesar pago: 1054 (42S22): Unknown column 'referencia' in 'field list'
+2025-12-13 17:38:57,456 - database.db_connection - INFO - Conexión cerrada
+2025-12-13 17:57:20,042 - database.db_connection - ERROR - Error en la consulta: 1054 (42S22): Unknown column 'referencia' in 'field list'
+2025-12-13 17:57:20,047 - modules.reception_module - ERROR - Error al procesar pago: 1054 (42S22): Unknown column 'referencia' in 'field list'
+2025-12-13 17:57:30,502 - database.db_connection - INFO - Conexión cerrada
+2025-12-13 18:08:54,977 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 18:09:05,774 - __main__ - INFO - Usuario autenticado: Rosa
+2025-12-13 18:09:37,185 - database.db_connection - ERROR - Error en la consulta: 1136 (21S01): Column count doesn't match value count at row 1
+2025-12-13 18:09:37,186 - modules.reception_module - ERROR - Error al procesar pago: 1136 (21S01): Column count doesn't match value count at row 1
+2025-12-13 18:15:31,219 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 18:15:40,688 - __main__ - INFO - Usuario autenticado: Rosa
+2025-12-13 18:18:26,306 - database.db_connection - INFO - Conexión cerrada
+2025-12-13 18:22:15,926 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 18:22:25,321 - __main__ - INFO - Usuario autenticado: admin
+2025-12-13 18:22:25,444 - database.db_connection - ERROR - Error en la consulta: 1146 (42S02): Table 'hotel_santa_fe.configuracion_hotel' doesn't exist
+2025-12-13 18:22:25,445 - modules.admin_module - ERROR - 1146 (42S02): Table 'hotel_santa_fe.configuracion_hotel' doesn't exist
+2025-12-13 18:23:03,251 - database.db_connection - INFO - Conexión cerrada
+2025-12-13 18:23:08,936 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 18:23:18,273 - __main__ - INFO - Usuario autenticado: recepcion
+2025-12-13 18:25:40,328 - database.db_connection - INFO - Conexión cerrada
+2025-12-13 20:04:48,813 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 20:06:10,279 - __main__ - INFO - Usuario autenticado: admin
+2025-12-13 20:06:10,629 - database.db_connection - ERROR - Error en la consulta: 1146 (42S02): Table 'hotel_santa_fe.configuracion_hotel' doesn't exist
+2025-12-13 20:06:10,630 - modules.admin_module - ERROR - 1146 (42S02): Table 'hotel_santa_fe.configuracion_hotel' doesn't exist
+2025-12-13 20:14:47,433 - database.db_connection - INFO - Conexión cerrada
+2025-12-13 20:15:00,974 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 20:16:07,412 - __main__ - INFO - Usuario autenticado: recepcion
+2025-12-13 20:18:16,361 - database.db_connection - INFO - Conexión cerrada
+2025-12-13 20:28:51,184 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 20:37:31,534 - __main__ - INFO - Usuario autenticado: recepcion
+2025-12-13 20:43:52,196 - database.db_connection - INFO - Conexión cerrada
+2025-12-13 20:43:58,432 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 20:44:11,579 - __main__ - INFO - Usuario autenticado: admin
+2025-12-13 20:44:11,824 - database.db_connection - ERROR - Error en la consulta: 1146 (42S02): Table 'hotel_santa_fe.configuracion_hotel' doesn't exist
+2025-12-13 20:44:11,827 - modules.admin_module - ERROR - 1146 (42S02): Table 'hotel_santa_fe.configuracion_hotel' doesn't exist
+2025-12-13 20:44:43,066 - database.db_connection - INFO - Conexión cerrada
+2025-12-13 20:44:48,786 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 20:46:02,205 - __main__ - INFO - Usuario autenticado: Luna
+2025-12-13 20:56:17,125 - database.db_connection - INFO - Conexión cerrada
+2025-12-13 20:58:42,835 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 20:59:03,104 - __main__ - INFO - Usuario autenticado: Luna
+2025-12-13 21:02:09,190 - database.db_connection - INFO - Conexión cerrada
+2025-12-13 21:04:46,225 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 21:05:02,616 - __main__ - INFO - Usuario autenticado: Luna
+2025-12-13 21:25:05,871 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 21:26:36,433 - __main__ - INFO - Usuario autenticado: Luna
+2025-12-13 21:29:03,912 - modules.reception_module - ERROR - Error al registrar entrada: unknown option "-bg"
+2025-12-13 21:29:46,270 - modules.reception_module - ERROR - Error al registrar entrada: unknown option "-bg"
+2025-12-13 21:29:49,298 - modules.reception_module - ERROR - Error al registrar entrada: unknown option "-bg"
+2025-12-13 21:30:49,826 - database.db_connection - INFO - Conexión cerrada
+2025-12-13 21:30:56,811 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2025-12-13 21:31:04,236 - __main__ - INFO - Usuario autenticado: Luna
+2025-12-13 22:52:44,907 - database.db_connection - INFO - Conexión cerrada
+2026-09-10 13:44:54,461 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2026-09-10 13:45:32,447 - database.db_connection - INFO - Conexión cerrada
+2026-09-10 13:49:58,142 - database.db_connection - INFO - Conexión exitosa a la base de datos: hotel_santa_fe
+2026-09-10 13:50:08,181 - __main__ - INFO - Usuario autenticado: admin
+2026-09-10 13:50:08,461 - database.db_connection - ERROR - Error en la consulta: 1146 (42S02): Table 'hotel_santa_fe.configuracion_hotel' doesn't exist
+2026-09-10 13:50:08,462 - modules.admin_module - ERROR - 1146 (42S02): Table 'hotel_santa_fe.configuracion_hotel' doesn't exist
+2026-09-10 13:51:09,255 - database.db_connection - INFO - Conexión cerrada
